@@ -1,6 +1,5 @@
 {
   "seen_news": [
-    "CBMizwFBVV95cUxObDNLRlUtREJDN3NHa1NDUlhfUVMtZjRrNFRhcklYLXVEb3FaQ1JpMl9QMTVZTGNDRlNyWEFlNzlqelY2SEVhTkd3NnpOWXhMdEZOeHFCTWFTQXVTMjRMUlRGREU1OU1Ub3BSdndZeFdFRmwzZ000U2lyamlpV1FXbDJ3QjRQN1hFSWkwRUVyazAxcjJyaHFYVnI0SEo5TFVPWnRQTlU0R2FZTmh6dTFWek1BZjl6dUNJbTUzOTZYNWZBLTRmXzVzXzBnN21Xdms",
     "CBMizwFBVV95cUxOcjlpWXN0eVNkOHB5OFhHNXJrUmlITGZYQ0doaDFyNEpkUWp6N3M1YUgyTU1NM05Zcy01YVNNZk5FZmdTbUQ5cnAzVFZMM1d6TS1sS3RYMXdZLVBhM2xHV1VIWnVFdzJlVUkyYnQ0UERUbnNUWUtZd2Q3S29nTEkzcGM4dXlLX2J4amRkck5aQU1DV2t5OTNiaFVBTFZuRGM5VHJSX21Vbk4xR1BWb2ZiZnNGSTBqN2ozejdrYTJBeldPczJQLTVyZExUTlJRVzQ",
     "CBMizwFBVV95cUxOd19PZnV5Q2ZxaUhwN1pCOF9Qc0pJMzB2cW1ZQUt1MnFxam1reTBzc2R1ZWlsdjVXUl81WXY4d1Jld0ZiRDJDMWUyY1BGelhhdDhaRnRKOTAzeGNtbjFybUhnMU9vNnNQQTZuVGtPdUVXTVZzT01MSXRVLWdjUXFvSkRkQ1dPa3BPZ3BaaXNhMW8zY0ZPeFZHbTBvX3Z4UWwwb2YzdVFENzQxQmFvQ3FqeGNGcXhPcGsySHhXeVAtaVlLOV9QakZnRnU4akM4ZFU",
     "CBMizwFBVV95cUxOeVAzbmZRU25tbUdXd3lPVzA1SmZxdVZtXzZ0TWVZNXpsMGJ2NkR3cm9BTkdWWEJlME5zZFJWc2RQUTVBSnhOcGtzejJBYlhhaHVQMFRhWlFRVjhXUy1GMTB6MEdmSWtuT2ZuMExsNzBqeDNhWTZVaTI4VW05eE5lUnZESDFXVDF6UElqWUdjb2puMndKV3dqTzE1LUdkX19zWE8ydE9BSGRpZ3ZIUzdIb2hva09HbFZub0N0X1NvZm82SVlsN3lDV1JQdV8zQjA",
@@ -109,6 +108,7 @@
     "aa217766-e293-41c3-ae0d-dddcc9003f63",
     "aa242e53-ff8c-50da-9e9f-835da07deb81",
     "aa36a0d3-e2ab-5e56-af8e-c95d57db7226",
+    "aa72b633-806a-53a2-be17-5fe6824c1e46",
     "aa8880a1-32a0-48bf-b75d-3d68d02f6f5f",
     "aa8beaa7-ff07-4992-a461-bef280ac8c74",
     "aac6a887-7f2e-4658-989b-cd53ca0f166e",
@@ -1504,18 +1504,18 @@
   "seen_trending": [
     "algorand",
     "bitcoin",
+    "bittensor",
     "ethereum",
     "hyperliquid",
-    "lighter",
     "near",
-    "pudgy-penguins",
+    "pearl-2",
+    "plasma",
     "quantum-resistant-ledger",
     "quantus",
     "ripple",
     "solana",
     "starknet",
-    "venice-token",
-    "world-liberty-financial",
+    "sui",
     "zcash"
   ],
   "initialized": true
