@@ -1,7 +1,5 @@
 {
   "seen_news": [
-    "CBMizwFBVV95cUxOcjlpWXN0eVNkOHB5OFhHNXJrUmlITGZYQ0doaDFyNEpkUWp6N3M1YUgyTU1NM05Zcy01YVNNZk5FZmdTbUQ5cnAzVFZMM1d6TS1sS3RYMXdZLVBhM2xHV1VIWnVFdzJlVUkyYnQ0UERUbnNUWUtZd2Q3S29nTEkzcGM4dXlLX2J4amRkck5aQU1DV2t5OTNiaFVBTFZuRGM5VHJSX21Vbk4xR1BWb2ZiZnNGSTBqN2ozejdrYTJBeldPczJQLTVyZExUTlJRVzQ",
-    "CBMizwFBVV95cUxOd19PZnV5Q2ZxaUhwN1pCOF9Qc0pJMzB2cW1ZQUt1MnFxam1reTBzc2R1ZWlsdjVXUl81WXY4d1Jld0ZiRDJDMWUyY1BGelhhdDhaRnRKOTAzeGNtbjFybUhnMU9vNnNQQTZuVGtPdUVXTVZzT01MSXRVLWdjUXFvSkRkQ1dPa3BPZ3BaaXNhMW8zY0ZPeFZHbTBvX3Z4UWwwb2YzdVFENzQxQmFvQ3FqeGNGcXhPcGsySHhXeVAtaVlLOV9QakZnRnU4akM4ZFU",
     "CBMizwFBVV95cUxOeVAzbmZRU25tbUdXd3lPVzA1SmZxdVZtXzZ0TWVZNXpsMGJ2NkR3cm9BTkdWWEJlME5zZFJWc2RQUTVBSnhOcGtzejJBYlhhaHVQMFRhWlFRVjhXUy1GMTB6MEdmSWtuT2ZuMExsNzBqeDNhWTZVaTI4VW05eE5lUnZESDFXVDF6UElqWUdjb2puMndKV3dqTzE1LUdkX19zWE8ydE9BSGRpZ3ZIUzdIb2hva09HbFZub0N0X1NvZm82SVlsN3lDV1JQdV8zQjA",
     "CBMizwFBVV95cUxPM2lOR2phY2VkNEhnWl9GVWY3LWxXbmFwNFBrendpMEpFUUZRaVZTd3JTTzZEN2R5QllwMFd3cy1YNnVHek00MXZKTnZYMmlmZ1FuUjN5SU9ydlM3b2ZMcEUxOVpNNnc3RktnNDdpMGY2aW1VU0gxSFBJNjlvdkRRcjFwT3ZJU0RiT2xMM3RSZnhTNFdIX0lIbXVaX0hpNGkxZVMyWnZ4TnNrVWxGbDJPemVtUkpXWVVYdEtGdHB2TndRNUs2TjlSUmR1bVJkQ3c",
     "CBMizwFBVV95cUxPMnpBejhWaXRJSzdQT0dZbXUwWWEyOXUtdjRJQzVzNGNBWkhpUGlhR0t6VkJpQ3RQT1FEZWk5Z0pqM3pEZGN1ajBVUkY0dXpiTlNPVGdMekVQM3pDbWpzM0pJXzhqUkxRZ19wekFUNWstdzVQUjBmQVNCcVgtZ25HQlVhVEx1MDVjdXk3eHNVQlJ5X2ctOVJWUE10UzhldjhCakVVWi0yQnVOb01xclZwSkd2ZzlrRDZxamlmVE9valp0WTRIbUpRTlp5N1Zpb2c",
@@ -943,6 +941,7 @@
     "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027",
     "https://cointelegraph.com/news/brazil-crypto-license-filing-deadline-hurdles-uncertainty",
     "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report",
+    "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud",
     "https://cointelegraph.com/news/btcpay-server-emergency-update-nginx-security-flaws",
     "https://cointelegraph.com/news/btcpay-server-hot-wallet-thefts-older-versions",
     "https://cointelegraph.com/news/btcs-offloads-44m-eth-reduce-defi-debt-market-downturn",
@@ -1412,6 +1411,7 @@
     "https://cointelegraph.com/news/trump-linked-tokens-lead-crypto-losses-after-democrats-sweep-in-the-us-midterms",
     "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales",
     "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12",
+    "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report",
     "https://cointelegraph.com/news/trump-nominates-hester-peirce-successor-among-sec-cftc-picks",
     "https://cointelegraph.com/news/trump-renews-call-for-nvidia-to-rehire-jensen-huang-as-ceo",
     "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs",
@@ -1502,20 +1502,20 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
+    "aave",
     "algorand",
     "bitcoin",
     "bittensor",
     "ethereum",
     "hyperliquid",
     "near",
-    "pearl-2",
-    "plasma",
+    "polkadot",
     "quantum-resistant-ledger",
     "quantus",
-    "ripple",
     "solana",
     "starknet",
     "sui",
+    "uniswap",
     "zcash"
   ],
   "initialized": true
