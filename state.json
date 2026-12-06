@@ -1,8 +1,5 @@
 {
   "seen_news": [
-    "CBMizwFBVV95cUxPTmxNeV9wLUJQQk9RVWZSYmlKUTBRUlpYakZoeGpZZ0twaG9NLXZuSDF1N3RlMGZLbHB2YVRGMW1tOVdnOGhZUjdXaHowZ3p3UVZwaHZuSnEtckZHa1lHOW9hQ1FFcEVaOXRVNmNfVTZIZmFtOWF1SVJBTWh4ZHE2MF9hbFctS2x5S1NjNG5yNDAxRVQ0dkpiRV9RM1JtN2hOSllKVDV1SDl4QngzTFRrLTNVRndJVXdTSi1rTnZvbFBJb2xsdVMydzlPc1pHLVk",
-    "CBMizwFBVV95cUxPU1BvRGRUczRTUmdNVjdVV1lGZHczSVpHdm82d3NmZzF4MVEtN0F1V1I2RVNYUGZMbzlZYy1naFVjU2d6RkFyZ2dVTGR0V1RSbEk5eEhYWEplXzV6U3ZBeXl5WTc3TS1kdTgtUDl2RUhNMXhOUzl3RWY0M2JUM055WUJCaFdmVlRhUWhBT1Fwc3h4RXJ4SUoyVU9pd0YyR0tHTkpGNjJ2VGdjSnZRem5mUk9TYi1kT0E1eDk5NTBoek5TSXI0SFFNbVY3Y1diTkU",
-    "CBMizwFBVV95cUxPUzRkTFFSaTRRRUxqbXFYX0ZFNGx0RU9vSE50S3l0QVNTb0xPQWJSYUNMTjZUcl9KQTd3Yk45cENPeHlfdUFOXzV5QjdXWUg0bnlCdERRR3A0aDRvc1ZEa2wyVTJxYTRmX01IOWZvaTJYNGV0TjRwZlVFcWtRYlFyNl84cTZJM3loMmpTcHRfTkVpZXo4dGEzbm5VSmh5cHBaaVRFY0YweVp1OWx6eVQ1TVJLcUVSMS1ONUwwQUk5TF90eC13Z19uVjRHVDJaRmM",
     "CBMizwFBVV95cUxPY1NSNHhiM0xXcXlYOFQ5UkZsRFcxRkNMOHNCNjBTQjR2b3loeHRMRWlfZG9MMU5zMGFRdUM0R0pqaG9hZ1FEcUhFVGRQUEk2MnJRNnBrLXpDX212TXZHYnplNlVNcmZPSWtwUENQeXkyT1F6Qm9rZUh3OUFYQ3R4YlVrLWFXZlpwMkNBbU94WU5rN2dpTFJWMlZzNm1sVXhaWW9xTUJQSjN4aHR0V2J3YjA2aWVETERzc3kyR3k0WHR4NG9CVXRDWEFEckx3WWs",
     "CBMizwFBVV95cUxPYjNmb001bXg4elo0T3BJdXFTajFfOC00TGNmbk5DRVhSVTVvS0tVTjRDQ2tnT1dYc2J2TFM5bTZmZEdHLWJzSGtwc3AyMTYxMVQwWmNoMXc0U2xTel9VTzVLb1VybElTc0tiS3VWbHZoTGdXcDZuTk5oenZONTM1N3dkc1lNS0pzRWZidGExZTNGbEVDTHJLRXpzRDFPVDV0SmhjWVM5bnpZdVM1cW9oMDNNUGtBbW1Oa3NwcTNDRURaX3JoaWFGSWJpS1pWZDg",
     "CBMizwFBVV95cUxPYlVsTDZOSGQwMTNubUVTUzBpekc3Z1FpeGM5WmY0bEktTHVRNi14Z3dFaFB6THQ0bXpMWTJ4NUFYYlVLck1RZnk5eUhzYTc2T1lDWWFOSlFPUXJndFFEQ1hGbjNucU5XZkpnMEc1VEgxbG9NcGpkcXk5dzdORl8zQUpnV2Q3Y3c3dUxiRmxKZXZGQm1rRHBuZEY4UWdacklwSFdJeDFaVFRnd3ByZ3pYSGZmT21uR3Y1bDBjY2Jib1E5UlU4WUhFTnZJdVkzcDA",
@@ -291,6 +288,7 @@
     "c9443b4d-cca7-4bf3-b4bd-502953d1a95d",
     "c947f630-0bf9-4c4c-a676-629bcc70909c",
     "c9c0a7d6-11ff-40e9-ab2b-450d8d39d158",
+    "c9e89829-5a54-49ca-82c9-765199695ee5",
     "c9ec96a4-152e-53a5-b5e6-d97fc90af5d3",
     "c9f925da-5f32-49a2-9222-adf365a3c5b6",
     "ca065de0-da8b-55b7-9190-a85de0b11abd",
@@ -1263,6 +1261,7 @@
     "https://cointelegraph.com/news/openai-builds-kill-switch-stop-rogue-agents",
     "https://cointelegraph.com/news/openai-model-spent-testnet-eth-without-authorization",
     "https://cointelegraph.com/news/paraguay-president-resigns-after-collapse-ueno-digital-bank",
+    "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank",
     "https://cointelegraph.com/news/pentagon-bans-us-forces-from-using-military-info-to-bet-in-prediction-markets",
     "https://cointelegraph.com/news/phantom-launches-kalshi-powered-prediction-markets-for-us-users",
     "https://cointelegraph.com/news/php-flaw-ai-vulnerability-apocalypse-immunefi-ceo",
@@ -1496,6 +1495,7 @@
     "https://cointelegraph.com/opinion/285b-binance-hackers-lost-shows-why-uk-needs-stablecoin-freeze-rules",
     "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong",
     "https://cointelegraph.com/opinion/enterprise-blockchain-come-back-from-dead",
+    "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying",
     "https://cointelegraph.com/opinion/future-onchain-fx-could-start-with-users-not-institutional-liquidity",
     "https://cointelegraph.com/opinion/uk-crypto-rules-regulated-defi-access",
     "https://cointelegraph.com/research/bitcoin-covenants-part-5-matt-op-ccv",
@@ -1504,19 +1504,19 @@
   "seen_trending": [
     "algorand",
     "bitcoin",
-    "bittensor",
-    "derive",
     "hyperliquid",
     "lighter",
-    "monero",
-    "near",
-    "nervos-network",
+    "official-trump",
     "pepe",
     "pudgy-penguins",
-    "quantum-resistant-ledger",
+    "qanplatform",
+    "quantus",
+    "ripple",
     "solana",
     "starknet",
-    "sui"
+    "tornado-cash",
+    "venice-token",
+    "world-liberty-financial"
   ],
   "initialized": true
 }
