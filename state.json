@@ -1,7 +1,5 @@
 {
   "seen_news": [
-    "CBMizwFBVV95cUxPR3dOMEVaaVFjRUhvM053eVA4YklKdUlGa0hOcm9EcHg0YzdRTU5kazhqLTIxYkNHT0d3dUlDUXhXQ0RuWnFKN1g5ZnRBVEtLbjNLR1NxV1F6eUNIRHRMMTQySTB3akFVZWFVZmd3YVhHZzZzc1VRSUtqV1ZxdHZ1LXlKZGxDSHk2ZWstY1YzMzl6QjUyNS1NcjdHdHQ3YXZDVjFDeFBDdmxuMHA2Y1dvOUNpcU1yc0dJRzFmVDBob1dCV2NzZk9XM3lNUGRkdHM",
-    "CBMizwFBVV95cUxPT2FRZDhGZU9JcEJxT05zbENtRlJLLTZ6RjIyN3RWMEgwNHlRX1hLSEJqSWJHaHNjU1NHY2puR3d5dHVQUDJIblYtZk9jVXR5Qkc4RDluUkZaY3NDR0xPNlQxcXZvQzctLUU0cmFna0hJZm5WWGtydmlfUjE5M2t4LTBsRmRRRGloRjF0X08xaWNKN3RyYmpYN0RfX245alg3NFZudHV3NVFra2pXSnVMZEczMmk3VVBhUFhKY0dLR0NXX2FKdGZBNkdmakFnZ2M",
     "CBMizwFBVV95cUxPTmxNeV9wLUJQQk9RVWZSYmlKUTBRUlpYakZoeGpZZ0twaG9NLXZuSDF1N3RlMGZLbHB2YVRGMW1tOVdnOGhZUjdXaHowZ3p3UVZwaHZuSnEtckZHa1lHOW9hQ1FFcEVaOXRVNmNfVTZIZmFtOWF1SVJBTWh4ZHE2MF9hbFctS2x5S1NjNG5yNDAxRVQ0dkpiRV9RM1JtN2hOSllKVDV1SDl4QngzTFRrLTNVRndJVXdTSi1rTnZvbFBJb2xsdVMydzlPc1pHLVk",
     "CBMizwFBVV95cUxPU1BvRGRUczRTUmdNVjdVV1lGZHczSVpHdm82d3NmZzF4MVEtN0F1V1I2RVNYUGZMbzlZYy1naFVjU2d6RkFyZ2dVTGR0V1RSbEk5eEhYWEplXzV6U3ZBeXl5WTc3TS1kdTgtUDl2RUhNMXhOUzl3RWY0M2JUM055WUJCaFdmVlRhUWhBT1Fwc3h4RXJ4SUoyVU9pd0YyR0tHTkpGNjJ2VGdjSnZRem5mUk9TYi1kT0E1eDk5NTBoek5TSXI0SFFNbVY3Y1diTkU",
     "CBMizwFBVV95cUxPUzRkTFFSaTRRRUxqbXFYX0ZFNGx0RU9vSE50S3l0QVNTb0xPQWJSYUNMTjZUcl9KQTd3Yk45cENPeHlfdUFOXzV5QjdXWUg0bnlCdERRR3A0aDRvc1ZEa2wyVTJxYTRmX01IOWZvaTJYNGV0TjRwZlVFcWtRYlFyNl84cTZJM3loMmpTcHRfTkVpZXo4dGEzbm5VSmh5cHBaaVRFY0YweVp1OWx6eVQ1TVJLcUVSMS1ONUwwQUk5TF90eC13Z19uVjRHVDJaRmM",
@@ -1202,6 +1200,7 @@
     "https://cointelegraph.com/news/mercado-bitcoin-phased-reopening-to-begin-monday-pledges-to-cover-losses",
     "https://cointelegraph.com/news/mercado-bitcoin-reopening-withdrawals-hack-suspended",
     "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack",
+    "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters",
     "https://cointelegraph.com/news/meta-launches-muse-wonder-ai-models-challenging-top-rivals",
     "https://cointelegraph.com/news/metaplanet-329m-convertible-bonds-pay-debt-share-buybacks",
     "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet",
@@ -1260,6 +1259,7 @@
     "https://cointelegraph.com/news/okxice-launch-113-tokenized-assets-objections",
     "https://cointelegraph.com/news/okxice-tokenized-stocks-blue-chips-push-back",
     "https://cointelegraph.com/news/openai-ai-payments-chatgpt-wallet-visa-mastercard-amex",
+    "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat",
     "https://cointelegraph.com/news/openai-builds-kill-switch-stop-rogue-agents",
     "https://cointelegraph.com/news/openai-model-spent-testnet-eth-without-authorization",
     "https://cointelegraph.com/news/paraguay-president-resigns-after-collapse-ueno-digital-bank",
@@ -1502,21 +1502,21 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
-    "aave",
     "algorand",
     "bitcoin",
-    "hedera-hashgraph",
+    "bittensor",
+    "derive",
     "hyperliquid",
-    "morpho",
+    "lighter",
+    "monero",
+    "near",
     "nervos-network",
+    "pepe",
+    "pudgy-penguins",
     "quantum-resistant-ledger",
-    "quantus",
     "solana",
     "starknet",
-    "sui",
-    "uniswap",
-    "world-liberty-financial",
-    "zcash"
+    "sui"
   ],
   "initialized": true
 }
