@@ -1502,20 +1502,20 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
+    "aave",
     "algorand",
     "bitcoin",
-    "bittensor",
+    "hedera-hashgraph",
     "hyperliquid",
-    "monero",
+    "morpho",
     "nervos-network",
-    "pearl-2",
-    "pudgy-penguins",
     "quantum-resistant-ledger",
     "quantus",
     "solana",
     "starknet",
     "sui",
-    "venice-token",
+    "uniswap",
+    "world-liberty-financial",
     "zcash"
   ],
   "initialized": true
