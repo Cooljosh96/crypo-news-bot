@@ -1,8 +1,5 @@
 {
   "seen_news": [
-    "b462ef8f-2b39-4b0a-ba55-bac4240d32be",
-    "b48c0ffb-a84e-506a-9a22-1383ffc3d49f",
-    "b4a8103e-465f-4c80-87cc-273ac9c7ac25",
     "b4edccbf-9c47-4739-b8ca-958f94149b0d",
     "b517bd45-334d-5127-ae88-6d24cf63dac7",
     "b54fe8b2-b734-4888-b383-61da3d264f47",
@@ -765,6 +762,7 @@
     "https://cointelegraph.com/news/australia-asic-crypto-settled-cfd-protections",
     "https://cointelegraph.com/news/australia-releases-draft-bill-to-adopt-oecd-crypto-tax-reporting-framework",
     "https://cointelegraph.com/news/australia-seeks-feedback-on-crypto-platform-rules-ahead-of-2027-rollout",
+    "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20",
     "https://cointelegraph.com/news/austria-supervised-crypto-firms-report-204b-h1-volume",
     "https://cointelegraph.com/news/avalanche-avax-crypto-nyse-tokenization-deal",
     "https://cointelegraph.com/news/aviva-investors-launches-tokenized-share-class-of-sterling-fund-on-xrp-ledger",
@@ -1089,6 +1087,7 @@
     "https://cointelegraph.com/news/hsbc-ant-digital-test-ai-agent-payments-using-tokenized-deposits",
     "https://cointelegraph.com/news/hsbc-launches-redcoin-hong-kong-dollar-stablecoin-payme",
     "https://cointelegraph.com/news/htx-halt-unlawful-uk-crypto-promotions-fca",
+    "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit",
     "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline",
     "https://cointelegraph.com/news/hyperliquid-hong-kong-regulators-alert-list",
     "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027",
@@ -1328,6 +1327,7 @@
     "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj",
     "https://cointelegraph.com/news/spacex-tokenization-okxice",
     "https://cointelegraph.com/news/spain-moves-grant-financial-watchdog-power-freeze-crypto-accounts",
+    "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide",
     "https://cointelegraph.com/news/stablecoin-remittances-cost-savings-traditional-transfers",
     "https://cointelegraph.com/news/stablecoins-move-400m-an-hour-as-73-of-volume-occurs-outside-banking-hours-coinbase-report",
     "https://cointelegraph.com/news/standard-chartered-acquire-zodia-custody-uk",
@@ -1502,21 +1502,21 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
-    "baby-doge-coin",
+    "backpack",
     "bitcoin",
     "bitway",
     "evaa-protocol",
-    "monad",
-    "near",
-    "pearl-2",
-    "pieverse",
+    "hyperliquid",
+    "kaspa",
+    "lighter",
+    "mog-coin",
+    "pi-network",
     "pons",
     "pudgy-penguins",
-    "quant-network",
-    "silencio",
-    "skyai",
     "solana",
-    "sui"
+    "sui",
+    "uniswap",
+    "zcash"
   ],
   "initialized": true
 }
