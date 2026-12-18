@@ -1,7 +1,5 @@
 {
   "seen_news": [
-    "c57fcebb-f84c-40d1-a0e1-018537afb1fa",
-    "c5cf4a71-ca4f-528b-84d1-a3d2a70b3d0b",
     "c5db2309-b9b1-4e06-89e0-ae5e8ac7cb1c",
     "c629112e-2377-5e03-8a7f-a83448981cef",
     "c65d087e-c5ed-5fb1-8cc7-1e3b37de3987",
@@ -581,6 +579,7 @@
     "https://cointelegraph.com/markets/bitcoin-reaction-to-pce-data",
     "https://cointelegraph.com/markets/bitcoin-realized-loss-metric-beats-june-high-open-interest-eyes-2-year-low",
     "https://cointelegraph.com/markets/bitcoin-rebounds-lows-nvidia-rally-sparks-500m-crypto-liquidations",
+    "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high",
     "https://cointelegraph.com/markets/bitcoin-retests-62k-nasdaq-futures-anthropic-debut",
     "https://cointelegraph.com/markets/bitcoin-returns-200-week-trend-line-analyst-sees-risk-57k-next",
     "https://cointelegraph.com/markets/bitcoin-risks-sub-76k-drop-as-7-fall-in-oil-fails-to-spark-btc-price-rally",
@@ -785,6 +784,7 @@
     "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat",
     "https://cointelegraph.com/news/bitget-liquid-exploits-push-crypto-hacks-near-12b-q3",
     "https://cointelegraph.com/news/bitget-plans-thai-crypto-exchange-acquisition-weeks-after-388m-hack",
+    "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara",
     "https://cointelegraph.com/news/bitget-to-discontinue-services-for-some-users-in-one-off-exercise",
     "https://cointelegraph.com/news/bitget-wallet-crypto-phishing-risk-detections-surge",
     "https://cointelegraph.com/news/bitgo-q3-2026-earnings-crypto-treasury-gains",
@@ -1502,21 +1502,21 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
+    "aero",
+    "avalanche-2",
     "bitcoin",
     "bittensor",
-    "eigenlayer",
-    "elrond-erd-2",
+    "chainlink",
+    "ethereum",
+    "extended-2",
     "hyperliquid",
-    "monad",
+    "kinetiq",
     "natix-network",
-    "pendle",
-    "pi-network",
+    "pearl-2",
+    "pons",
     "pump-fun",
-    "ripple",
     "solana",
-    "tacit-token",
-    "world-liberty-financial",
-    "zcash"
+    "venice-token"
   ],
   "initialized": true
 }
