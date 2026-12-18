@@ -1,6 +1,5 @@
 {
   "seen_news": [
-    "c32c0f19-5876-5e8c-b76e-71cfb9d97ae6",
     "c35a21d0-120e-414f-93ef-f2347f20e554",
     "c35f6059-900a-4233-8e2f-63f8c54b891e",
     "c3b03d6c-24cd-4c0d-922a-29c24804464e",
@@ -804,6 +803,7 @@
     "https://cointelegraph.com/news/blackrock-ishares-bitcoin-managed-protection-etf-pbit",
     "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual",
     "https://cointelegraph.com/news/blackrock-launches-tokenized-money-market-fund-stablecoins-hong-kong",
+    "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures",
     "https://cointelegraph.com/news/blockchain-cftc-approval-derivatives-prediction-markets",
     "https://cointelegraph.com/news/blockchain-investigator-chainalysis-hit-by-cybersecurity-incident",
     "https://cointelegraph.com/news/blockchain-is-perfect-solution-for-ai-agent-trust-vechain-ceo-says",
@@ -1502,18 +1502,18 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
+    "akedo",
+    "binancecoin",
     "bitcoin",
     "bittensor",
     "ethena",
-    "ethereum",
-    "hyperliquid",
+    "layerzero",
     "natix-network",
-    "notcoin",
     "pearl-2",
-    "pi-network",
-    "sei-network",
+    "pump-fun",
+    "quant-network",
     "solana",
-    "sui",
+    "starknet",
     "velo",
     "venice-token",
     "zcash"
