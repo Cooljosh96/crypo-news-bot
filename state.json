@@ -1,9 +1,5 @@
 {
   "seen_news": [
-    "c35a21d0-120e-414f-93ef-f2347f20e554",
-    "c35f6059-900a-4233-8e2f-63f8c54b891e",
-    "c3b03d6c-24cd-4c0d-922a-29c24804464e",
-    "c3b42e74-da57-55bd-95c4-6b2edf61774f",
     "c3f38e07-db21-50e3-a6c5-e24434a05eec",
     "c3ff6d5b-a049-5c5b-819f-b1cbb05d9d1a",
     "c45e54a8-4544-4fa8-b01b-d64955a07a2d",
@@ -284,6 +280,7 @@
     "ebfe6ec7-485f-586a-9cb1-75d353fb9bbf",
     "ec127f73-6189-4cdb-8a95-3e34daf6edc2",
     "ec6eea68-06f0-491a-8b00-218229803180",
+    "ec7f41a6-46c2-52a9-b653-5e9813094469",
     "ecbb6501-1147-5eae-a287-bacd54bdf1ee",
     "ecbc641a-6192-546d-b5cb-f65b0cebd743",
     "ed07756f-c168-5f0e-9656-b6019d85cf07",
@@ -393,6 +390,7 @@
     "fbbb521b-c8e1-52af-95e1-80be9980c96b",
     "fbbd284a-47ea-41ec-b535-699e14a42a6a",
     "fc1b16f2-014f-572d-9185-497ebff86910",
+    "fc31687b-c1d5-5fff-90f1-2e1b00dbefa9",
     "fc78a2f7-b6d9-40b0-8aa3-899cd0ce31c4",
     "fc9ca749-eee2-433a-8783-6b0d5ada2a38",
     "fca5b3a9-d4b8-4007-ae74-ed8c0b4a93db",
@@ -868,6 +866,7 @@
     "https://cointelegraph.com/news/coinbase-broadridge-tokenized-stock-shareholder-notices",
     "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
     "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
+    "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia",
     "https://cointelegraph.com/news/coinbase-kalshi-cftc-stock-perpetual-futures-lawsuit",
     "https://cointelegraph.com/news/coinbase-occ-approval-national-trust-bank-charter",
     "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats",
@@ -893,6 +892,7 @@
     "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027",
     "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage",
     "https://cointelegraph.com/news/crypto-exchanges-need-dollar-caps-on-hot-wallets-certik",
+    "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade",
     "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
     "https://cointelegraph.com/news/crypto-hackers-stole-57-cents-every-1-earned-ark",
     "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi",
@@ -1502,21 +1502,21 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
-    "akedo",
-    "binancecoin",
     "bitcoin",
     "bittensor",
-    "ethena",
+    "eigenlayer",
+    "ethereum",
+    "hyperliquid",
+    "initia",
+    "internet-computer",
     "layerzero",
-    "natix-network",
-    "pearl-2",
-    "pump-fun",
-    "quant-network",
+    "monad",
+    "openeden",
+    "ripple",
     "solana",
-    "starknet",
-    "velo",
     "venice-token",
-    "zcash"
+    "zcash",
+    "zilliqa"
   ],
   "initialized": true
 }
