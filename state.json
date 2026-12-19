@@ -1502,21 +1502,21 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
-    "algorand",
+    "antseed",
     "bitcoin",
-    "evaa-protocol",
-    "gala",
+    "bittensor",
+    "ethereum",
     "initia",
-    "lighter",
-    "monad",
-    "morpho",
-    "pepe",
+    "layerzero",
+    "litecoin",
+    "momentum-3",
+    "natix-network",
+    "ondo-finance",
+    "pi-network",
     "pons",
-    "pump-fun",
-    "river",
     "solana",
     "starknet",
-    "zcash"
+    "sui"
   ],
   "initialized": true
 }
