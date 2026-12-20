@@ -1,6 +1,5 @@
 {
   "seen_news": [
-    "c76ba590-bdb1-4672-911a-ef07802e9109",
     "c76f7119-6647-58e8-bc40-d4270fc246d9",
     "c77c5359-c58c-4570-9fe7-6c3dff7d2e45",
     "c786407f-9f87-50af-9caf-1c9c68a2f3c4",
@@ -1094,6 +1093,7 @@
     "https://cointelegraph.com/news/keystone-breach-deepens-hackers-stole-key-used-to-verify-wallets-as-genuine",
     "https://cointelegraph.com/news/keystone-says-website-breach-exposed-hardware-wallet-buyers-addresses",
     "https://cointelegraph.com/news/kimber-digital-securities-broker-dealer-tokenization",
+    "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report",
     "https://cointelegraph.com/news/kraken-parent-payward-gains-market-share-slower-trading-earnings",
     "https://cointelegraph.com/news/kraken-receives-vara-approval-uae-expansion",
     "https://cointelegraph.com/news/kraken-xstocks-200-tokenized-uk-eu-equities",
@@ -1502,20 +1502,20 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
+    "algorand",
+    "binancecoin",
     "bitcoin",
+    "elrond-erd-2",
     "ethena",
     "ethereum",
-    "hyperliquid",
-    "jelly-my-jelly",
-    "litecoin",
-    "monero",
-    "natix-network",
+    "injective-protocol",
+    "peaq-2",
     "pearl-2",
-    "pons",
-    "pump-fun",
     "solana",
     "starknet",
-    "sui",
+    "vechain",
+    "velo",
+    "venice-token",
     "zcash"
   ],
   "initialized": true
