@@ -1503,20 +1503,20 @@
   ],
   "seen_trending": [
     "algorand",
-    "backpack",
     "bitcoin",
-    "bittensor",
-    "ethereum",
-    "gala",
-    "lighter",
-    "monad",
-    "natix-network",
+    "bitway",
+    "dogecoin",
+    "ethena",
     "near",
-    "skyai",
+    "ondo-finance",
+    "pearl-2",
+    "ripple",
     "solana",
+    "spx6900",
     "starknet",
     "venice-token",
-    "zcash"
+    "virtual-protocol",
+    "world-liberty-financial"
   ],
   "initialized": true
 }
