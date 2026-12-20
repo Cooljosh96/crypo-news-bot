@@ -1,6 +1,5 @@
 {
   "seen_news": [
-    "c7a67fb5-f549-4c49-bf48-542cbe1aa5dc",
     "c7a7ae62-52db-48ae-a693-4d54baceed86",
     "c7b5c244-1db8-5c75-ac17-d52905456c94",
     "c7d0a44f-f362-5faf-b9fb-b41ad79846f5",
@@ -438,6 +437,7 @@
     "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack",
     "https://cointelegraph.com/magazine/france-is-worlds-most-dangerous-place-for-bitcoiners-90-attacks-in-7-months",
     "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu",
+    "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything",
     "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express",
     "https://cointelegraph.com/magazine/how-aussie-bitcoiners-can-avoid-2027s-shock-cgt-increase-part-1",
     "https://cointelegraph.com/magazine/how-to-preserve-wealth-and-access-it-during-a-national-emergency",
@@ -1502,21 +1502,21 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
-    "algorand",
     "bitcoin",
-    "bitway",
-    "dogecoin",
-    "ethena",
-    "near",
+    "bittensor",
+    "cardano",
+    "geodnet",
+    "natix-network",
     "ondo-finance",
-    "pearl-2",
-    "ripple",
+    "pepe",
+    "pons",
+    "pump-fun",
     "solana",
     "spx6900",
     "starknet",
+    "useless-3",
     "venice-token",
-    "virtual-protocol",
-    "world-liberty-financial"
+    "zama"
   ],
   "initialized": true
 }
