@@ -1502,21 +1502,21 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
-    "aero",
-    "arbitrum",
     "bitcoin",
-    "bittensor",
-    "chainlink",
+    "ethena",
     "ethereum",
-    "iota",
+    "hyperliquid",
     "jelly-my-jelly",
+    "litecoin",
+    "monero",
     "natix-network",
+    "pearl-2",
+    "pons",
     "pump-fun",
-    "ripple",
     "solana",
-    "spx6900",
     "starknet",
-    "venice-token"
+    "sui",
+    "zcash"
   ],
   "initialized": true
 }
