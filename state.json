@@ -1,6 +1,5 @@
 {
   "seen_news": [
-    "c7a7ae62-52db-48ae-a693-4d54baceed86",
     "c7b5c244-1db8-5c75-ac17-d52905456c94",
     "c7d0a44f-f362-5faf-b9fb-b41ad79846f5",
     "c7e65f39-fab8-4271-84ec-c59d56cb7525",
@@ -217,6 +216,7 @@
     "e60f23d3-f488-522b-9d63-a144e02af180",
     "e6553d05-25cb-561c-a338-b0140a38311c",
     "e6a2463f-48b9-4861-9e40-52c0b160dc4f",
+    "e6a4522c-bca2-455c-b94b-7c3d89face17",
     "e6cd05c9-b744-5626-a243-09be6f04a6fb",
     "e70b4203-a2fa-5a6c-9292-d69d9b194d40",
     "e719a650-c966-5ff1-9b77-1722d56cc9ea",
@@ -1502,21 +1502,21 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
+    "aero",
     "bitcoin",
     "bittensor",
-    "cardano",
-    "geodnet",
-    "natix-network",
+    "ethereum",
+    "fetch-ai",
+    "near",
     "ondo-finance",
-    "pepe",
     "pons",
     "pump-fun",
+    "ripple",
     "solana",
     "spx6900",
-    "starknet",
-    "useless-3",
+    "uniswap",
     "venice-token",
-    "zama"
+    "zcash"
   ],
   "initialized": true
 }
