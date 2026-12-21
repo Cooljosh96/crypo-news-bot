@@ -1,9 +1,5 @@
 {
   "seen_news": [
-    "c7b5c244-1db8-5c75-ac17-d52905456c94",
-    "c7d0a44f-f362-5faf-b9fb-b41ad79846f5",
-    "c7e65f39-fab8-4271-84ec-c59d56cb7525",
-    "c82404a6-f4a8-47b1-9d1b-2a248b4a5cc9",
     "c82550a1-cd38-40ed-bc8b-778cab3df3c5",
     "c84ab07e-3263-5e5d-a724-78c8d9aa16b1",
     "c88f807f-415c-4973-8d5e-00277a7bee77",
@@ -206,6 +202,7 @@
     "e4599475-c4ce-5ade-bd56-e4c3d825fdc0",
     "e4bd5b91-0e43-5a4f-9f1a-fc959a94cf8b",
     "e4c30568-daaa-50da-8591-839e2680c622",
+    "e4ed5296-cd4d-5716-88c5-ac29e596cbf5",
     "e51d2a43-37ca-454e-a3e9-0a1b14edd512",
     "e56439d5-b246-4280-80fb-d9da5898047a",
     "e57eb466-c452-5248-856f-eee44743f46e",
@@ -374,6 +371,7 @@
     "fbbd284a-47ea-41ec-b535-699e14a42a6a",
     "fc1b16f2-014f-572d-9185-497ebff86910",
     "fc31687b-c1d5-5fff-90f1-2e1b00dbefa9",
+    "fc354f72-c4a9-471f-acf6-fc41e3cc21f4",
     "fc78a2f7-b6d9-40b0-8aa3-899cd0ce31c4",
     "fc9ca749-eee2-433a-8783-6b0d5ada2a38",
     "fca5b3a9-d4b8-4007-ae74-ed8c0b4a93db",
@@ -1144,9 +1142,11 @@
     "https://cointelegraph.com/news/metaplanet-super-league-2100-btc-us-bitcoin-treasury-deal",
     "https://cointelegraph.com/news/metaplanet-swings-170m-loss-bitcoin-sale-earnings",
     "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales",
+    "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate",
     "https://cointelegraph.com/news/michael-saylor-strategy-250-btc-buy",
     "https://cointelegraph.com/news/microsoft-365-global-outage-outlook-teams-ai-services",
     "https://cointelegraph.com/news/microsoft-365-outage-resolved-cyberattack-ruled-out",
+    "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers",
     "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters",
     "https://cointelegraph.com/news/mirae-asset-securities-tokenized-notes-solana",
     "https://cointelegraph.com/news/moldyroost-malware-drain-iphone-wallets-one-tap",
@@ -1502,21 +1502,21 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
-    "aero",
+    "arweave",
     "bitcoin",
     "bittensor",
-    "ethereum",
-    "fetch-ai",
+    "cardano",
+    "collector-crypt",
+    "hyperliquid",
     "near",
     "ondo-finance",
-    "pons",
-    "pump-fun",
-    "ripple",
+    "pearl-2",
+    "pi-network",
     "solana",
-    "spx6900",
+    "starknet",
     "uniswap",
     "venice-token",
-    "zcash"
+    "worldcoin-wld"
   ],
   "initialized": true
 }
