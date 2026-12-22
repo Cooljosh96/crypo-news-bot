@@ -1,8 +1,5 @@
 {
   "seen_news": [
-    "cb50a2f3-2ab0-425e-b94f-2d26f785a90f",
-    "cb7e51f5-f3b6-4e32-b4e2-65c995f49d05",
-    "cb92e018-dfeb-5e13-b1a4-09b0893687b8",
     "cb982b52-ddb8-4db1-b1d6-45321b251835",
     "cbc57ec0-fbcb-5164-9be5-44fe2e237c52",
     "cbcf4343-88d1-5a5c-aa4f-4b932d94cf0c",
@@ -685,6 +682,7 @@
     "https://cointelegraph.com/news/aviva-investors-launches-tokenized-share-class-of-sterling-fund-on-xrp-ledger",
     "https://cointelegraph.com/news/babylon-native-bitcoin-collateral-aave-v4-proposal",
     "https://cointelegraph.com/news/balajis-singapore-of-social-media-begins-with-a-wave-of-bans",
+    "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears",
     "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair",
     "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks",
     "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins",
@@ -760,6 +758,7 @@
     "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision",
     "https://cointelegraph.com/news/bitcoin-selloff-weak-demand-forced-liquidations-21shares",
     "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn",
+    "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
     "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat",
     "https://cointelegraph.com/news/bitget-liquid-exploits-push-crypto-hacks-near-12b-q3",
     "https://cointelegraph.com/news/bitget-mica-austria-european-expansion",
@@ -768,6 +767,7 @@
     "https://cointelegraph.com/news/bitget-to-discontinue-services-for-some-users-in-one-off-exercise",
     "https://cointelegraph.com/news/bitget-wallet-crypto-phishing-risk-detections-surge",
     "https://cointelegraph.com/news/bitgo-q3-2026-earnings-crypto-treasury-gains",
+    "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger",
     "https://cointelegraph.com/news/bithumb-discloses-data-leak-after-internal-system-breach-report",
     "https://cointelegraph.com/news/bitmart-hack-security-staffing-crypto-exchange-restructuring",
     "https://cointelegraph.com/news/bitmine-6b-net-loss-eth-treasury-holdings",
@@ -1503,20 +1503,20 @@
   ],
   "seen_trending": [
     "aero",
-    "arbitrum",
     "bitcoin",
-    "bittensor",
-    "ethereum",
-    "fetch-ai",
+    "chainlink",
+    "gala",
+    "genlayer",
+    "hedera-hashgraph",
     "home",
     "hyperliquid",
+    "monad",
     "ondo-finance",
-    "pearl-2",
+    "pump-fun",
     "solana",
-    "starknet",
     "sui",
     "venice-token",
-    "zcash"
+    "verge"
   ],
   "initialized": true
 }
