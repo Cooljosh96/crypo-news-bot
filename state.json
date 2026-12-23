@@ -1,6 +1,5 @@
 {
   "seen_news": [
-    "cd5ac4c3-083b-5689-852b-96b8ea142dc9",
     "cd6c157d-3c8a-5159-a5fb-8bc80bf21c23",
     "cd7fea8e-c25c-5804-8fd8-3640f696440a",
     "cd8e026d-a266-4ba2-ba76-2c8cca1dda36",
@@ -1422,6 +1421,7 @@
     "https://cointelegraph.com/news/us-justice-department-business-groups-defi-illinois-crypto-tax",
     "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks",
     "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule",
+    "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission",
     "https://cointelegraph.com/news/us-midterm-prediction-markets",
     "https://cointelegraph.com/news/us-midterms-2026-live-results-and-what-they-mean-for-crypto",
     "https://cointelegraph.com/news/us-midterms-2026-stake-crypto-election-day",
@@ -1502,20 +1502,20 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
+    "aero",
+    "algorand",
+    "binancecoin",
     "bitcoin",
-    "canton-network",
-    "ethena",
-    "ethereum",
-    "extended-2",
-    "hyperliquid",
-    "kaspa",
-    "lighter",
+    "bittensor",
+    "dogecoin",
     "ondo-finance",
-    "pump-fun",
+    "pepe",
+    "ripple",
     "solana",
     "starknet",
-    "useless-3",
+    "sui",
     "venice-token",
+    "worldcoin-wld",
     "zcash"
   ],
   "initialized": true
