@@ -1,7 +1,5 @@
 {
   "seen_news": [
-    "d04d826b-c33a-548d-926b-fdd6c514463d",
-    "d0a25c8a-bfc6-5dc8-a01a-68b723d30a9e",
     "d0bfaeac-a2bd-5145-9ffd-bd0aeb29c750",
     "d0f4f440-36f9-4888-b8c0-1a81c5404fd2",
     "d0f645c9-019d-44ee-8f02-b94438326de8",
@@ -350,6 +348,7 @@
     "https://cointelegraph.com/magazine/5-alternatives-to-ledger-to-store-your-bitcoin",
     "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same",
     "https://cointelegraph.com/magazine/7-bizarre-things-crypto-whales-spent-a-fortune-on",
+    "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan",
     "https://cointelegraph.com/magazine/ai-agent-disputes-sent-to-internet-court-and-a-jury-of-ai-agents",
     "https://cointelegraph.com/magazine/ai-agents-are-using-credit-cards-where-does-that-leave-crypto",
     "https://cointelegraph.com/magazine/ai-agents-help-rescue-eths-glamsterdam-fork-steal-my-bitcoin-site-hodlers-digest",
@@ -778,6 +777,7 @@
     "https://cointelegraph.com/news/btcpay-server-hot-wallet-thefts-older-versions",
     "https://cointelegraph.com/news/btcs-offloads-44m-eth-reduce-defi-debt-market-downturn",
     "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password",
+    "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million",
     "https://cointelegraph.com/news/bybit-first-full-dubai-spot-trading-license",
     "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts",
     "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade",
@@ -1502,21 +1502,21 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
+    "algorand",
+    "antseed",
     "bitcoin",
-    "bittensor",
-    "ethena",
-    "hyperliquid",
-    "near",
-    "ondo-finance",
+    "ethereum",
+    "kaspa",
+    "monero",
+    "official-trump",
+    "pearl-2",
     "pepe",
-    "ripple",
+    "render-token",
     "solana",
     "starknet",
-    "sui",
-    "surplus-intelligence",
     "venice-token",
-    "zcash",
-    "zilliqa"
+    "zama",
+    "zcash"
   ],
   "initialized": true
 }
