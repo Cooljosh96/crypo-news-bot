@@ -1,8 +1,5 @@
 {
   "seen_news": [
-    "cfb4e8cf-7041-5e2a-89f7-7e61b574e6aa",
-    "d01ced87-500a-4612-99cf-035f3b8b6876",
-    "d04c9fe1-a5e7-5c00-b7e5-8b11e7257e6a",
     "d04d826b-c33a-548d-926b-fdd6c514463d",
     "d0a25c8a-bfc6-5dc8-a01a-68b723d30a9e",
     "d0bfaeac-a2bd-5145-9ffd-bd0aeb29c750",
@@ -491,6 +488,7 @@
     "https://cointelegraph.com/markets/bitcoin-miners-plunge-up-to-13-in-wall-streets-worst-selloff-since-july",
     "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100",
     "https://cointelegraph.com/markets/bitcoin-nears-3-week-low-as-oil-heads-higher-on-iran-strike-woes",
+    "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
     "https://cointelegraph.com/markets/bitcoin-oversold-ai-risks-grayscale",
     "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review",
     "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision",
@@ -1242,6 +1240,7 @@
     "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation",
     "https://cointelegraph.com/news/russia-finalizes-crypto-trading-rules-november-rollout",
     "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining",
+    "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live",
     "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt",
     "https://cointelegraph.com/news/russia-usdt-buyer-face-22-tax-december-launch",
     "https://cointelegraph.com/news/rwa-protocol-stusdt-winds-down-three-years-after-23b-tvl-peak",
@@ -1369,6 +1368,7 @@
     "https://cointelegraph.com/news/tokenized-stocks-after-hours-trading-solana-bnb-chain",
     "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins",
     "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning",
+    "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
     "https://cointelegraph.com/news/trezor-cryptobilis-wallet-implant-funds-warning",
     "https://cointelegraph.com/news/trezor-customer-data-exposed-in-3rd-partner-breach-this-year",
     "https://cointelegraph.com/news/trezor-preventative-steps-wallet-tampering-reports",
@@ -1502,21 +1502,21 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
-    "antseed",
     "bitcoin",
     "bittensor",
     "ethena",
-    "ethereum",
-    "genlayer",
-    "hedera-hashgraph",
     "hyperliquid",
-    "monad",
-    "monero",
-    "pi-network",
+    "near",
+    "ondo-finance",
+    "pepe",
     "ripple",
     "solana",
+    "starknet",
+    "sui",
+    "surplus-intelligence",
     "venice-token",
-    "world-liberty-financial"
+    "zcash",
+    "zilliqa"
   ],
   "initialized": true
 }
