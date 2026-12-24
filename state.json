@@ -1,8 +1,5 @@
 {
   "seen_news": [
-    "cf5f517d-ede2-5641-8253-4d228fe2fead",
-    "cf69ebe9-4c0d-48d0-a0ad-c82ef5bbdf18",
-    "cf74fd50-7d21-511a-a8b8-16137daa4b09",
     "cfb4e8cf-7041-5e2a-89f7-7e61b574e6aa",
     "d01ced87-500a-4612-99cf-035f3b8b6876",
     "d04c9fe1-a5e7-5c00-b7e5-8b11e7257e6a",
@@ -426,6 +423,7 @@
     "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips",
     "https://cointelegraph.com/markets/bitcoin-60k-liquidity-stocks-gain-nvidia-1158b-earnings-beat",
     "https://cointelegraph.com/markets/bitcoin-74k-stocks-us-bond-yield-inflation-cpi",
+    "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce",
     "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia",
     "https://cointelegraph.com/markets/bitcoin-below-70k-stocks-slip-cooler-us-ppi-print",
     "https://cointelegraph.com/markets/bitcoin-binance-hack-strive-ceo",
@@ -1192,6 +1190,7 @@
     "https://cointelegraph.com/news/openai-builds-kill-switch-stop-rogue-agents",
     "https://cointelegraph.com/news/openai-model-spent-testnet-eth-without-authorization",
     "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw",
+    "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals",
     "https://cointelegraph.com/news/paraguay-president-resigns-after-collapse-ueno-digital-bank",
     "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals",
     "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group",
@@ -1272,6 +1271,7 @@
     "https://cointelegraph.com/news/shinhan-sbi-japan-korea-travel-yen-stablecoin",
     "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures",
     "https://cointelegraph.com/news/singapore-german-central-banks-settlement-cbdcs",
+    "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours",
     "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis",
     "https://cointelegraph.com/news/sky-community-proposes-50m-buybacks-stusds-liquidity-crisis",
     "https://cointelegraph.com/news/sky-emergency-vote-25m-transfer-stusds-liquidity-stress",
@@ -1502,21 +1502,21 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
-    "aero",
-    "algorand",
+    "antseed",
     "bitcoin",
+    "bittensor",
+    "ethena",
     "ethereum",
-    "jito-governance-token",
-    "kaspa",
-    "notcoin",
-    "official-trump",
-    "pepe",
-    "render-token",
-    "starknet",
-    "toshi",
+    "genlayer",
+    "hedera-hashgraph",
+    "hyperliquid",
+    "monad",
+    "monero",
+    "pi-network",
+    "ripple",
+    "solana",
     "venice-token",
-    "world-liberty-financial",
-    "zcash"
+    "world-liberty-financial"
   ],
   "initialized": true
 }
