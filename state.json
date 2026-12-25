@@ -1,6 +1,5 @@
 {
   "seen_news": [
-    "d0f4f440-36f9-4888-b8c0-1a81c5404fd2",
     "d0f645c9-019d-44ee-8f02-b94438326de8",
     "d10d9c84-dee5-523c-83c6-27412593a886",
     "d115bad8-653e-47fb-b22c-29c6eb4300e0",
@@ -715,6 +714,7 @@
     "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone",
     "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography",
     "https://cointelegraph.com/news/bitcoin-etf-flows-follow-price-trends-dwf-labs",
+    "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
     "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses",
     "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
     "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
@@ -1502,20 +1502,20 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
-    "akash-network",
-    "antseed",
-    "binancecoin",
+    "aero",
     "bitcoin",
-    "celestia",
+    "dogecoin",
+    "ethena",
+    "ethereum",
     "hyperliquid",
-    "jelly-my-jelly",
-    "official-trump",
-    "polkadot",
-    "polygon-ecosystem-token",
-    "pump-fun",
+    "injective-protocol",
+    "kaspa",
+    "lighter",
+    "near",
+    "ondo-finance",
+    "solana",
     "starknet",
-    "venice-token",
-    "world-liberty-financial",
+    "sui",
     "zcash"
   ],
   "initialized": true
