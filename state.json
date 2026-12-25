@@ -1,6 +1,5 @@
 {
   "seen_news": [
-    "d0bfaeac-a2bd-5145-9ffd-bd0aeb29c750",
     "d0f4f440-36f9-4888-b8c0-1a81c5404fd2",
     "d0f645c9-019d-44ee-8f02-b94438326de8",
     "d10d9c84-dee5-523c-83c6-27412593a886",
@@ -347,6 +346,7 @@
     "https://cointelegraph.com/magazine/36b-flees-binance-on-reopen-thorchain-co-founder-opposes-coin-freeze-hodlers-digest",
     "https://cointelegraph.com/magazine/5-alternatives-to-ledger-to-store-your-bitcoin",
     "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same",
+    "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year",
     "https://cointelegraph.com/magazine/7-bizarre-things-crypto-whales-spent-a-fortune-on",
     "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan",
     "https://cointelegraph.com/magazine/ai-agent-disputes-sent-to-internet-court-and-a-jury-of-ai-agents",
@@ -1502,20 +1502,20 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
-    "algorand",
+    "akash-network",
     "antseed",
+    "binancecoin",
     "bitcoin",
-    "ethereum",
-    "kaspa",
-    "monero",
+    "celestia",
+    "hyperliquid",
+    "jelly-my-jelly",
     "official-trump",
-    "pearl-2",
-    "pepe",
-    "render-token",
-    "solana",
+    "polkadot",
+    "polygon-ecosystem-token",
+    "pump-fun",
     "starknet",
     "venice-token",
-    "zama",
+    "world-liberty-financial",
     "zcash"
   ],
   "initialized": true
