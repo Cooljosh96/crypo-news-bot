@@ -1,6 +1,5 @@
 {
   "seen_news": [
-    "d146bd64-9ccc-4fef-965a-9dbb1bb7fd4a",
     "d1a05973-3a7c-4b0b-9a7f-512c78b8c157",
     "d1adc8cf-991f-472c-a210-dedf8d42a8f8",
     "d1d11c56-b0da-5475-b781-bf484ce86fa9",
@@ -361,6 +360,7 @@
     "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov",
     "https://cointelegraph.com/magazine/bitcoin-to-1m-by-2030-almost-certainly-not-says-dragonflys-qureshi",
     "https://cointelegraph.com/magazine/bitcoin-turns-18-has-the-original-rebel-grown-up",
+    "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
     "https://cointelegraph.com/magazine/bitcoins-best-buying-opportunity-ever-has-arrived-mark-moss",
     "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time",
     "https://cointelegraph.com/magazine/bunker-mode-wont-protect-your-crypto-critics-say",
@@ -1502,21 +1502,21 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
-    "aero",
-    "antseed",
+    "backpack",
     "bitcoin",
-    "cap-4",
     "cardano",
-    "ethereum",
-    "fetch-ai",
+    "hedera-hashgraph",
+    "hyperliquid",
+    "lighter",
     "official-trump",
     "ondo-finance",
-    "pi-network",
-    "polygon-ecosystem-token",
+    "ripple",
     "solana",
     "starknet",
     "sui",
-    "zcash"
+    "venice-token",
+    "zcash",
+    "zilliqa"
   ],
   "initialized": true
 }
