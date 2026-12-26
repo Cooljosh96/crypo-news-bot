@@ -1,6 +1,5 @@
 {
   "seen_news": [
-    "d1adc8cf-991f-472c-a210-dedf8d42a8f8",
     "d1d11c56-b0da-5475-b781-bf484ce86fa9",
     "d231e86a-fd9b-413b-9605-2522d3528db0",
     "d2e96157-15c3-4e0f-9e84-ac78b5510198",
@@ -58,6 +57,7 @@
     "d88b9f42-616b-415f-bc0f-b05ada38eb2d",
     "d896317b-c30d-4ebd-90fa-22637c0e5839",
     "d8aea466-fb2d-558f-bacf-21bceeec885d",
+    "d8b1c4c3-3d6d-4744-8a28-02bd882f4926",
     "d8c32434-9f80-5723-a63f-13075f9f74cf",
     "d8eaaf34-4600-4870-a582-af3fd23e4275",
     "d8f58f83-5329-5290-956c-8a5ab803d06c",
@@ -1502,21 +1502,21 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
+    "algorand",
+    "aptos",
     "bitcoin",
     "bittensor",
-    "ethereum",
+    "canton-network",
     "hyperliquid",
-    "injective-protocol",
+    "initia",
+    "layerzero",
     "lighter",
-    "morpho",
-    "near",
-    "official-trump",
-    "ondo-finance",
-    "pi-network",
-    "pump-fun",
-    "quant-network",
-    "venice-token",
-    "zcash"
+    "monad",
+    "monero",
+    "movement",
+    "skyai",
+    "solana",
+    "venice-token"
   ],
   "initialized": true
 }
