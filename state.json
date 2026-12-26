@@ -1,6 +1,5 @@
 {
   "seen_news": [
-    "d1d11c56-b0da-5475-b781-bf484ce86fa9",
     "d231e86a-fd9b-413b-9605-2522d3528db0",
     "d2e96157-15c3-4e0f-9e84-ac78b5510198",
     "d2f064f5-6484-42c4-959f-3391176303b8",
@@ -371,6 +370,7 @@
     "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest",
     "https://cointelegraph.com/magazine/cybersecuritys-black-october-how-to-protect-yourself",
     "https://cointelegraph.com/magazine/ethereums-new-defi-security-tool-raises-questions-over-censorship",
+    "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout",
     "https://cointelegraph.com/magazine/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack",
     "https://cointelegraph.com/magazine/france-is-worlds-most-dangerous-place-for-bitcoiners-90-attacks-in-7-months",
     "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu",
@@ -1502,21 +1502,21 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
-    "algorand",
-    "aptos",
     "bitcoin",
     "bittensor",
     "canton-network",
+    "ethereum",
     "hyperliquid",
-    "initia",
-    "layerzero",
+    "injective-protocol",
+    "internet-computer",
     "lighter",
-    "monad",
-    "monero",
-    "movement",
-    "skyai",
-    "solana",
-    "venice-token"
+    "official-trump",
+    "ondo-finance",
+    "pi-network",
+    "starknet",
+    "tau-fa",
+    "venice-token",
+    "zcash"
   ],
   "initialized": true
 }
