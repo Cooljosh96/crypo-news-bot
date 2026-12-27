@@ -1,7 +1,5 @@
 {
   "seen_news": [
-    "d2f064f5-6484-42c4-959f-3391176303b8",
-    "d3312cef-930b-556b-a797-0f11551d5774",
     "d336a08e-0f52-4648-8468-6541e40f3911",
     "d336a384-d5be-5fea-86e1-6f9bacfb05d8",
     "d34e70c4-381f-4e45-9b95-8d904dac900f",
@@ -359,6 +357,7 @@
     "https://cointelegraph.com/magazine/bitcoin-turns-18-has-the-original-rebel-grown-up",
     "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
     "https://cointelegraph.com/magazine/bitcoins-best-buying-opportunity-ever-has-arrived-mark-moss",
+    "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026",
     "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time",
     "https://cointelegraph.com/magazine/bunker-mode-wont-protect-your-crypto-critics-say",
     "https://cointelegraph.com/magazine/can-decentralized-phone-networks-power-the-ai-revolution",
@@ -1498,25 +1497,26 @@
     "https://cointelegraph.com/opinion/future-onchain-fx-could-start-with-users-not-institutional-liquidity",
     "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals",
     "https://cointelegraph.com/opinion/uk-crypto-rules-regulated-defi-access",
+    "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first",
     "https://cointelegraph.com/research/bitcoin-covenants-part-5-matt-op-ccv",
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
-    "aero",
-    "baby-doge-coin",
-    "big-time",
     "bitcoin",
     "bittensor",
-    "internet-computer",
+    "chainlink",
+    "ethereum",
+    "hyperliquid",
+    "le-chonk",
     "magma-finance",
+    "monad",
+    "official-trump",
     "ondo-finance",
-    "pi-network",
-    "quant-network",
-    "ripple",
+    "pieverse",
+    "pump-fun",
     "starknet",
     "sui",
-    "venice-token",
-    "zcash"
+    "venice-token"
   ],
   "initialized": true
 }
