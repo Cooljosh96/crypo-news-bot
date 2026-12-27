@@ -1,6 +1,5 @@
 {
   "seen_news": [
-    "d336a08e-0f52-4648-8468-6541e40f3911",
     "d336a384-d5be-5fea-86e1-6f9bacfb05d8",
     "d34e70c4-381f-4e45-9b95-8d904dac900f",
     "d370e45a-3552-59d8-8b39-20d229e9993e",
@@ -390,6 +389,7 @@
     "https://cointelegraph.com/magazine/scammer-loses-48m-stored-on-tampered-ledgers-asia-express",
     "https://cointelegraph.com/magazine/should-you-leave-australia-to-avoid-47-tax-on-crypto-gains",
     "https://cointelegraph.com/magazine/tampered-ledger-reported-in-singapore-a-month-before-news-broke-asia-express",
+    "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026",
     "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027",
     "https://cointelegraph.com/magazine/us-sellers-drive-bitcoin-crash-jensen-plots-comeback-hodlers-digest",
     "https://cointelegraph.com/magazine/very-racist-netflix-sbf-series-bitmarts-319m-shortfall-asia-express",
@@ -1502,21 +1502,21 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
+    "aero",
     "bitcoin",
     "bittensor",
-    "chainlink",
     "ethereum",
     "hyperliquid",
     "le-chonk",
     "magma-finance",
-    "monad",
     "official-trump",
     "ondo-finance",
-    "pieverse",
+    "pearl-2",
     "pump-fun",
-    "starknet",
-    "sui",
-    "venice-token"
+    "ripple",
+    "shiba-inu",
+    "solana",
+    "zcash"
   ],
   "initialized": true
 }
