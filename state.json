@@ -1,7 +1,5 @@
 {
   "seen_news": [
-    "d5c44ee5-f6e9-5edb-960a-1db64d11e147",
-    "d5cfc4d0-34eb-5288-8275-8fa1e1580a5a",
     "d60d77a4-5914-468a-a5e0-0e7b03fb7668",
     "d625dba5-c410-56ac-b3e0-f7e147d4a534",
     "d633d650-94f9-5d99-92c3-b3e018612842",
@@ -420,6 +418,7 @@
     "https://cointelegraph.com/markets/bitcoin-etf-240-million-outflow-bearish-phase",
     "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears",
     "https://cointelegraph.com/markets/bitcoin-etf-assets-three-month-low-78-billion",
+    "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day",
     "https://cointelegraph.com/markets/bitcoin-etf-outflow-btc-below-82k",
     "https://cointelegraph.com/markets/bitcoin-etf-outflows-2-35-billion-blackrock-11-session-streak",
     "https://cointelegraph.com/markets/bitcoin-etf-outflows-persist-while-equity-investors-buy-the-dip",
@@ -811,6 +810,7 @@
     "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
     "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
     "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
+    "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack",
     "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia",
     "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin",
     "https://cointelegraph.com/news/coinbase-kalshi-cftc-stock-perpetual-futures-lawsuit",
@@ -1502,21 +1502,21 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
-    "backpack",
+    "algorand",
     "bitcoin",
+    "bittensor",
     "bitway",
-    "ethereum",
-    "linea",
-    "magma-finance",
+    "impossible-cloud-network-token",
+    "layerzero",
+    "lighter",
     "near",
-    "pepe",
-    "polygon-ecosystem-token",
+    "ondo-finance",
     "pump-fun",
-    "shiba-inu",
+    "sky",
     "solana",
-    "starknet",
-    "venice-token",
-    "zcash"
+    "sui",
+    "uniswap",
+    "venice-token"
   ],
   "initialized": true
 }
