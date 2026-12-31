@@ -1,6 +1,5 @@
 {
   "seen_news": [
-    "d9fe6660-302e-4d75-b2a1-ba278bba6244",
     "da4117b5-ddfe-4acf-909d-cd2b308d8651",
     "da73ec1d-f0de-421a-8f0f-cb64f22cc42f",
     "daa58ade-169e-5d81-8566-becf7b9a588a",
@@ -367,6 +366,7 @@
     "https://cointelegraph.com/markets/bitcoin-binance-hack-strive-ceo",
     "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels",
     "https://cointelegraph.com/markets/bitcoin-bounces-from-7-week-low-under-76k-as-democrats-eye-congress-sweep",
+    "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
     "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play",
     "https://cointelegraph.com/markets/bitcoin-circles-815k-etf-cost-basis-as-trump-iran-comments-send-stocks-lower",
     "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates",
@@ -1502,19 +1502,19 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
-    "aave",
     "bitcoin",
     "bittensor",
-    "enjincoin",
+    "canton-network",
     "ethereum",
+    "hyperliquid",
+    "lighter",
     "magma-finance",
     "near",
-    "pearl-2",
-    "pepe",
-    "ripple",
+    "render-token",
+    "skyai",
+    "solana",
     "starknet",
-    "stellar",
-    "uniswap",
+    "stonk-3",
     "venice-token",
     "zcash"
   ],
