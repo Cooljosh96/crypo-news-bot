@@ -1,9 +1,5 @@
 {
   "seen_news": [
-    "dad280d3-de0e-5941-97dc-c3f74f1a66ee",
-    "daf3de9f-3254-4566-9424-a0e276be3004",
-    "db1c99e3-d202-510d-876f-cef7218bdbea",
-    "db238bcb-23a4-4d4d-9351-fdcc3fc2b108",
     "db330356-924d-4582-89e4-bb2eacde4c0e",
     "db3cb16d-1b27-58ca-a83c-fb64104d4b52",
     "db454398-cd22-526d-ac49-aba52bf0dd61",
@@ -284,6 +280,7 @@
     "https://cointelegraph.com/magazine/binances-65b-freeze-order-hong-kong-suspicious-of-hype-asia-express",
     "https://cointelegraph.com/magazine/bitcoin-holders-have-received-ecash-what-can-you-with-it",
     "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung",
+    "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry",
     "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov",
     "https://cointelegraph.com/magazine/bitcoin-to-1m-by-2030-almost-certainly-not-says-dragonflys-qureshi",
     "https://cointelegraph.com/magazine/bitcoin-turns-18-has-the-original-rebel-grown-up",
@@ -480,6 +477,7 @@
     "https://cointelegraph.com/markets/bitcoin-speculators-btc-exchanges-unrealized-loss-727k",
     "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant",
     "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high",
+    "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks",
     "https://cointelegraph.com/markets/bitcoin-stocks-nvidia-analyst-68k-target",
     "https://cointelegraph.com/markets/bitcoin-stocks-wobble-waller-talks-shock-50-point-rate-hike",
     "https://cointelegraph.com/markets/bitcoin-supply-metric-new-capitulation-signal",
@@ -667,6 +665,7 @@
     "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone",
     "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography",
     "https://cointelegraph.com/news/bitcoin-etf-flows-follow-price-trends-dwf-labs",
+    "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales",
     "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
     "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026",
     "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses",
@@ -1209,6 +1208,7 @@
     "https://cointelegraph.com/news/recap-binances-record-63b-hack-unfolded",
     "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy",
     "https://cointelegraph.com/news/redotpay-weighs-confidential-us-ipo-filing-by-year-end-bloomberg",
+    "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
     "https://cointelegraph.com/news/revolut-four-blockchain-funds-private-markets",
     "https://cointelegraph.com/news/revolut-secures-gibraltar-crypto-license-to-support-global-expansion",
     "https://cointelegraph.com/news/riots-28b-ai-deal-lifts-shares-as-hut-8-faces-transition-costs",
@@ -1502,21 +1502,21 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
-    "aero",
     "bitcoin",
     "bittensor",
-    "bitway",
-    "cardano",
-    "flare-networks",
-    "layerzero",
+    "fartcoin",
+    "hyperliquid",
     "magma-finance",
     "near",
-    "peaq-2",
-    "skyai",
+    "official-trump",
+    "pearl-2",
+    "polkadot",
+    "pump-fun",
+    "ripple",
+    "solana",
     "starknet",
-    "sui",
-    "turbo",
-    "zama"
+    "venice-token",
+    "zcash"
   ],
   "initialized": true
 }
