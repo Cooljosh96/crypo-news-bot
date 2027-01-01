@@ -1502,21 +1502,21 @@
     "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys"
   ],
   "seen_trending": [
+    "aero",
     "bitcoin",
     "bittensor",
-    "canton-network",
-    "enjincoin",
-    "ethereum",
+    "bitway",
+    "cardano",
+    "flare-networks",
     "layerzero",
     "magma-finance",
     "near",
-    "official-trump",
-    "pearl-2",
-    "solana",
+    "peaq-2",
+    "skyai",
     "starknet",
-    "terra-luna",
-    "venice-token",
-    "zcash"
+    "sui",
+    "turbo",
+    "zama"
   ],
   "initialized": true
 }
