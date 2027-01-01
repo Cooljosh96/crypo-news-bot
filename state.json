@@ -1,6 +1,5 @@
 {
   "seen_news": [
-    "db330356-924d-4582-89e4-bb2eacde4c0e",
     "db3cb16d-1b27-58ca-a83c-fb64104d4b52",
     "db454398-cd22-526d-ac49-aba52bf0dd61",
     "db7218b0-9100-5696-92c3-0fce8b4d298d",
@@ -333,6 +332,7 @@
     "https://cointelegraph.com/magazine/vitaliks-pivots-to-eth-as-a-store-of-value-us-election-weighs-on-crypto-hodlers-digest",
     "https://cointelegraph.com/magazine/wall-street-killed-bitcoins-wild-rallies-markus-thielen",
     "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan",
+    "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026",
     "https://cointelegraph.com/magazine/will-bitcoins-big-rebound-hold-more-tampered-ledgers-found-hodlers-digest",
     "https://cointelegraph.com/magazine/will-golds-infinite-mint-bug-make-bitcoin-more-valuable",
     "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions",
@@ -1504,18 +1504,18 @@
   "seen_trending": [
     "bitcoin",
     "bittensor",
-    "fartcoin",
+    "ethereum",
     "hyperliquid",
+    "kaspa",
     "magma-finance",
     "near",
     "official-trump",
     "pearl-2",
-    "polkadot",
-    "pump-fun",
-    "ripple",
+    "quant-network",
     "solana",
     "starknet",
     "venice-token",
+    "wiki-cat",
     "zcash"
   ],
   "initialized": true
