@@ -1,6 +1,5 @@
 {
   "seen_news": [
-    "db3cb16d-1b27-58ca-a83c-fb64104d4b52",
     "db454398-cd22-526d-ac49-aba52bf0dd61",
     "db7218b0-9100-5696-92c3-0fce8b4d298d",
     "dbe8d728-57ca-4b7e-94cb-c57266d8227f",
@@ -248,6 +247,7 @@
     "fea36b3d-f3da-4ee7-a3fd-81bd01806655",
     "fed5b90f-d21f-5a6e-a346-90f6691aa975",
     "fed809e9-067c-5c8a-930c-54832aec609f",
+    "feded0de-f5f6-4dc7-8f54-f71dad592a03",
     "feea366e-35fe-47b0-89eb-1c94327f0fea",
     "ff22a9f4-376b-4060-837a-b40f77059535",
     "ff418d7c-7a09-5dcb-aa95-769161cc5f5a",
@@ -1503,19 +1503,19 @@
   ],
   "seen_trending": [
     "bitcoin",
-    "bittensor",
-    "ethereum",
+    "home",
     "hyperliquid",
-    "kaspa",
     "magma-finance",
     "near",
-    "official-trump",
+    "orbio-so",
     "pearl-2",
-    "quant-network",
+    "pi-network",
+    "ripple",
     "solana",
     "starknet",
+    "sui",
+    "the-innovation-game",
     "venice-token",
-    "wiki-cat",
     "zcash"
   ],
   "initialized": true
